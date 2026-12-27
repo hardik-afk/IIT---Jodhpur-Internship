@@ -1,0 +1,40 @@
+dataset,split,yolo_class_id,class_name,images_with_class,annotation_count,regions_under_5_pixels,annotation_type
+M3T2,train,0,surface_crack,174,1510,,Original YOLO boxes
+M3T2,train,1,paint_peeling,69,397,,Original YOLO boxes
+M3T2,train,2,efflorescence,33,64,,Original YOLO boxes
+M3T2,train,3,window,269,1396,,Original YOLO boxes
+M3T2,train,4,ac_unit,53,143,,Original YOLO boxes
+M3T2,train,5,vent,76,302,,Original YOLO boxes
+M3T2,train,6,delamination,229,786,,Original YOLO boxes
+M3T2,train,7,water_seepage,215,1169,,Original YOLO boxes
+M3T2,val,0,surface_crack,20,45,,Original YOLO boxes
+M3T2,val,1,paint_peeling,2,2,,Original YOLO boxes
+M3T2,val,2,efflorescence,2,4,,Original YOLO boxes
+M3T2,val,3,window,64,286,,Original YOLO boxes
+M3T2,val,4,ac_unit,6,36,,Original YOLO boxes
+M3T2,val,5,vent,40,96,,Original YOLO boxes
+M3T2,val,6,delamination,54,157,,Original YOLO boxes
+M3T2,val,7,water_seepage,108,828,,Original YOLO boxes
+M3T2,test,0,surface_crack,2,23,,Original YOLO boxes
+M3T2,test,1,paint_peeling,1,4,,Original YOLO boxes
+M3T2,test,2,efflorescence,14,41,,Original YOLO boxes
+M3T2,test,3,window,80,147,,Original YOLO boxes
+M3T2,test,4,ac_unit,12,20,,Original YOLO boxes
+M3T2,test,5,vent,23,38,,Original YOLO boxes
+M3T2,test,6,delamination,81,156,,Original YOLO boxes
+M3T2,test,7,water_seepage,48,102,,Original YOLO boxes
+BFDD_working_copy,train,0,cracks,354,13375,1260,Boxes derived from 8-connected mask regions
+BFDD_working_copy,train,1,peeling,81,453,18,Boxes derived from 8-connected mask regions
+BFDD_working_copy,train,2,hollow_areas,69,586,39,Boxes derived from 8-connected mask regions
+BFDD_working_copy,train,3,stains,152,2190,302,Boxes derived from 8-connected mask regions
+BFDD_working_copy,train,4,erosion,222,2191,172,Boxes derived from 8-connected mask regions
+BFDD_working_copy,val,0,cracks,257,6791,133,Boxes derived from 8-connected mask regions
+BFDD_working_copy,val,1,peeling,39,135,11,Boxes derived from 8-connected mask regions
+BFDD_working_copy,val,2,hollow_areas,168,4842,197,Boxes derived from 8-connected mask regions
+BFDD_working_copy,val,3,stains,225,4242,549,Boxes derived from 8-connected mask regions
+BFDD_working_copy,val,4,erosion,148,1494,60,Boxes derived from 8-connected mask regions
+BFDD_working_copy,test,0,cracks,222,4808,49,Boxes derived from 8-connected mask regions
+BFDD_working_copy,test,1,peeling,68,220,2,Boxes derived from 8-connected mask regions
+BFDD_working_copy,test,2,hollow_areas,146,1813,24,Boxes derived from 8-connected mask regions
+BFDD_working_copy,test,3,stains,207,2500,55,Boxes derived from 8-connected mask regions
+BFDD_working_copy,test,4,erosion,102,737,10,Boxes derived from 8-connected mask regions
