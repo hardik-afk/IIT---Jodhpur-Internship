@@ -1,0 +1,24 @@
+{
+  "mode": "rgb",
+  "weights": "prepared_m3t\\runs\\rgb\\weights\\best.pt",
+  "imgsz": 640,
+  "overall": {
+    "split": "test",
+    "images": 126,
+    "boxes": 531,
+    "precision": 0.6040813458523568,
+    "recall": 0.3293972916137794,
+    "F1": 0.42632525534445687,
+    "mAP50": 0.3120418076461924,
+    "mAP50-95": 0.16841380612155082
+  },
+  "poor_classes": [
+    "water_seepage",
+    "delamination",
+    "efflorescence",
+    "paint_peeling",
+    "surface_crack",
+    "ac_unit"
+  ],
+  "classes_without_test_boxes": []
+}
