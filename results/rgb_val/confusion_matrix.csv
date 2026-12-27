@@ -1,0 +1,10 @@
+predicted \ true,surface_crack,paint_peeling,efflorescence,window,ac_unit,vent,delamination,water_seepage,background
+surface_crack,14,0,0,0,0,0,0,0,1812
+paint_peeling,0,1,0,0,0,1,0,0,243
+efflorescence,0,0,2,0,0,0,0,2,61
+window,0,0,0,286,1,0,0,2,1419
+ac_unit,0,0,0,0,35,0,0,0,214
+vent,0,0,0,0,0,93,0,0,582
+delamination,7,0,0,0,0,0,15,31,13997
+water_seepage,1,0,0,0,0,0,10,113,20289
+background,23,1,2,0,0,2,132,680,0

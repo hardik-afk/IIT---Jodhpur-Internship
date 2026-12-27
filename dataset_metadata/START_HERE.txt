@@ -1,0 +1,1 @@
+Open README.md for the package overview. Each dataset has its own README.md and dataset.yaml. The pair_index.csv file links the RGB and thermal images. Class-wise image and annotation counts are available in class_counts.csv.

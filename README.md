@@ -1,10 +1,43 @@
+# Group 4 – P2 Dataset Package
+
+This package contains the paired RGB and thermal datasets prepared for the P2 vision work, along with the `desal` dataset viewer and verification tool.
+
+## Contents
+
+- **M3T2** contains 674 RGB–thermal image pairs with the original YOLO annotations.
+- **BFDD** contains 838 RGB–thermal image pairs, the corresponding segmentation masks, and YOLO-format labels derived from those masks.
+- The class-count tables show the image and annotation distribution across the dataset splits.
+- The pair index links each RGB image to its matching thermal image and annotation.
+- The train, validation, and test folders are organised by capture date.
+
+## Using the datasets
+
+Each dataset folder contains a `dataset.yaml` file with the RGB image paths, split locations, and class names. The thermal image paths are also listed there. For paired RGB–thermal experiments, use the `pair_index.csv` file to load both images with the same image ID.
+
+For BFDD, the original segmentation masks are retained in the `masks` folder. The YOLO labels are stored separately in `labels`.
+
+### Dataset splits
+
+| Dataset | Training pairs | Validation pairs | Test pairs |
+|---|---:|---:|---:|
+| M3T2 | 412 | 136 | 126 |
+| BFDD | 357 | 257 | 224 |
+
+The splits keep capture dates within a single partition.
+
+### Project use
+
+These datasets are shortlisted public proxy datasets for Group 4's P2 RGB–Thermal Defect Benchmark and Edge Detector work.
+
+---
+
 # desal: RGB-Thermal Dataset Viewer and Checker
 
 A small Python tool that loads and displays sample RGB-thermal image pairs, with YOLO box overlays where available. A `--verify` mode checks that the pairs and annotations are consistent. It has been run on the M3T Façade and BFDD datasets.
 
 ## Setup
 
-```
+```bash
 pip install numpy pillow matplotlib
 ```
 
@@ -19,19 +52,19 @@ Run the commands from the folder containing `desal.py`, and replace the paths wi
 
 **View 3 random pairs with boxes (M3T):**
 
-```
+```bash
 python desal.py --images "M3T2/images/train" --thermal "M3T2/ir/train" --labels "M3T2/labels/train"
 ```
 
 **View pairs without labels (BFDD):**
 
-```
+```bash
 python desal.py --images "Dataset_1x/RGB" --thermal "Dataset_1x/IR"
 ```
 
 **Check a whole dataset** (add `--verify`; use `--masks` for BFDD mask folders):
 
-```
+```bash
 python desal.py --verify --images "M3T2/images/train" --thermal "M3T2/ir/train" --labels "M3T2/labels/train"
 python desal.py --verify --images "Dataset_1x/RGB" --thermal "Dataset_1x/IR" --masks "Dataset_1x/Label" --save bfdd_report.png
 ```
@@ -55,7 +88,7 @@ python desal.py --verify --images "Dataset_1x/RGB" --thermal "Dataset_1x/IR" --m
 - Missing, malformed, out-of-range or tiny YOLO boxes, and empty label files.
 - Masks that are missing or differ in size from their image.
 
-Name matching and file coverage cover every file. Size, alignment and mask-size checks use a random sample of up to 200 pairs.
+Name matching and file coverage cover every file. Size, alignment, and mask-size checks use a random sample of up to 200 pairs.
 
 ## Results
 

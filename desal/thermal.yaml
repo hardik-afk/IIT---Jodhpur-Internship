@@ -1,0 +1,11 @@
+# thermal baseline on M3T (Hanshika's split). Keep the settings identical across the three
+# configs so the comparison is fair; change only 'mode'.
+mode: thermal
+data: prepared_m3t      # folder made by prepare_from_csv.py (contains rgb/, thermal/, fused/)
+model: yolo11n.pt
+epochs: 50
+imgsz: 640
+batch: 16
+seed: 0
+device: ""               # "" = automatic; use 0 for the first GPU
+workers: 2
