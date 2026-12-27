@@ -1,0 +1,127 @@
+image,true_boxes,predicted_boxes,missed,false_positives,missed_classes
+DJI_20250403103734_0309.png,21,2,20,1,surface_crack window
+DJI_20250703092113_0029.png,14,1,13,0,efflorescence water_seepage
+DJI_20250403104606_0038.png,11,3,10,2,delamination paint_peeling surface_crack
+DJI_20250703091831_0009.png,13,1,12,0,delamination efflorescence water_seepage
+DJI_20250703092108_0028.png,11,1,11,1,delamination efflorescence water_seepage
+DJI_20250703160626_0087.png,8,3,8,3,delamination water_seepage
+DJI_20250703091655_0003.png,10,2,9,1,efflorescence water_seepage
+DJI_20250703105604_0141.png,9,7,6,4,ac_unit delamination vent window
+DJI_20250703105513_0129.png,9,6,6,3,ac_unit vent water_seepage window
+DJI_20250703092119_0030.png,10,2,8,0,delamination efflorescence water_seepage
+DJI_20250703105616_0144.png,8,6,5,3,ac_unit vent window
+DJI_20250703091841_0010.png,6,1,6,1,delamination efflorescence water_seepage
+DJI_20250703105454_0125.png,9,6,5,2,ac_unit delamination vent
+DJI_20250703141427_0013.png,9,4,6,1,delamination efflorescence
+DJI_20250703160622_0086.png,7,0,7,0,delamination water_seepage
+DJI_20250703164833_0034.png,7,0,7,0,delamination water_seepage
+DJI_20250703092203_0032.png,6,0,6,0,delamination water_seepage
+DJI_20250703101330_0013.png,7,1,6,0,delamination water_seepage
+DJI_20250703104728_0069.png,5,3,4,2,delamination vent
+DJI_20250703105533_0135.png,7,7,3,3,ac_unit delamination window
+DJI_20250703142304_0095.png,8,2,6,0,delamination water_seepage window
+DJI_20250703173037_0061.png,2,4,2,4,delamination window
+DJI_20250703092035_0025.png,3,2,3,2,delamination water_seepage
+DJI_20250703101335_0014.png,6,1,5,0,water_seepage
+DJI_20250703101352_0017.png,3,6,1,4,delamination
+DJI_20250703103444_0001.png,7,4,4,1,ac_unit efflorescence
+DJI_20250703105338_0113.png,8,5,4,1,ac_unit window
+DJI_20250703141432_0014.png,5,2,4,1,delamination efflorescence
+DJI_20250703142247_0091.png,6,3,4,1,delamination water_seepage window
+DJI_20250703164811_0028.png,4,1,4,1,delamination
+DJI_20250703165133_0061.png,5,2,4,1,delamination water_seepage
+DJI_20250703165220_0071.png,2,5,1,4,water_seepage
+DJI_20250703172632_0019.png,4,5,2,3,delamination vent
+DJI_20250703173055_0066.png,4,3,3,2,delamination
+DJI_20250703091702_0004.png,6,2,4,0,efflorescence water_seepage
+DJI_20250703091734_0005.png,5,1,4,0,efflorescence water_seepage
+DJI_20250703092011_0024.png,5,1,4,0,water_seepage
+DJI_20250703141237_0004.png,3,1,3,1,delamination
+DJI_20250703141352_0006.png,7,3,4,0,delamination
+DJI_20250703141510_0021.png,7,3,4,0,delamination
+DJI_20250703142259_0094.png,7,3,4,0,delamination water_seepage
+DJI_20250703162110_0068.png,3,1,3,1,delamination
+DJI_20250703164804_0026.png,2,2,2,2,delamination
+DJI_20250703165107_0055.png,3,3,2,2,delamination
+DJI_20250703165122_0059.png,3,1,3,1,delamination
+DJI_20250703165124_0060.png,5,3,3,1,delamination water_seepage
+DJI_20250703172636_0020.png,4,4,2,2,delamination vent
+DJI_20250703173048_0064.png,1,3,1,3,window
+DJI_20250703091817_0007.png,4,1,3,0,efflorescence water_seepage
+DJI_20250703091823_0008.png,4,1,3,0,water_seepage
+DJI_20250703091847_0011.png,3,0,3,0,water_seepage
+DJI_20250703091904_0014.png,4,1,3,0,water_seepage
+DJI_20250703101259_0007.png,4,1,3,0,water_seepage
+DJI_20250703104637_0058.png,5,2,3,0,efflorescence vent
+DJI_20250703104814_0077.png,5,4,2,1,ac_unit
+DJI_20250703105003_0102.png,7,4,3,0,delamination efflorescence
+DJI_20250703105009_0103.png,5,4,2,1,ac_unit delamination
+DJI_20250703105329_0111.png,8,5,3,0,ac_unit vent
+DJI_20250703105529_0134.png,6,3,3,0,ac_unit vent window
+DJI_20250703141418_0011.png,3,2,2,1,delamination
+DJI_20250703141441_0016.png,5,2,3,0,delamination
+DJI_20250703142252_0092.png,6,3,3,0,delamination water_seepage
+DJI_20250703155307_0026.png,2,1,2,1,delamination
+DJI_20250703160406_0072.png,5,4,2,1,delamination
+DJI_20250703160418_0074.png,4,3,2,1,delamination window
+DJI_20250703160612_0083.png,2,1,2,1,delamination water_seepage
+DJI_20250703164708_0011.png,3,0,3,0,delamination
+DJI_20250703164721_0014.png,2,1,2,1,delamination water_seepage
+DJI_20250703164814_0029.png,2,1,2,1,delamination
+DJI_20250703164818_0030.png,3,0,3,0,delamination
+DJI_20250703164826_0032.png,3,0,3,0,delamination
+DJI_20250703165147_0065.png,2,1,2,1,delamination
+DJI_20250703165157_0066.png,2,1,2,1,delamination
+DJI_20250703172520_0005.png,4,7,0,3,
+DJI_20250703173031_0059.png,1,4,0,3,
+DJI_20250703173104_0069.png,3,2,2,1,delamination
+DJI_20250703091853_0012.png,3,1,2,0,delamination water_seepage
+DJI_20250703091858_0013.png,3,1,2,0,water_seepage
+DJI_20250703100931_0001.png,3,1,2,0,delamination
+DJI_20250703101225_0002.png,2,2,1,1,water_seepage
+DJI_20250703101314_0010.png,3,1,2,0,water_seepage
+DJI_20250703101344_0016.png,3,1,2,0,delamination water_seepage
+DJI_20250703101531_0029.png,4,6,0,2,
+DJI_20250703105408_0116.png,4,2,2,0,ac_unit delamination
+DJI_20250703142139_0078.png,2,0,2,0,water_seepage
+DJI_20250703142242_0090.png,5,3,2,0,water_seepage
+DJI_20250703155332_0032.png,2,2,1,1,delamination
+DJI_20250703160646_0094.png,1,1,1,1,water_seepage
+DJI_20250703162052_0063.png,1,1,1,1,water_seepage
+DJI_20250703164700_0009.png,2,0,2,0,delamination water_seepage
+DJI_20250703164752_0022.png,1,1,1,1,water_seepage
+DJI_20250703164755_0023.png,2,0,2,0,delamination water_seepage
+DJI_20250703164800_0025.png,1,1,1,1,delamination
+DJI_20250703164807_0027.png,1,1,1,1,water_seepage
+DJI_20250703164822_0031.png,2,0,2,0,delamination
+DJI_20250703164829_0033.png,1,1,1,1,delamination
+DJI_20250703164836_0035.png,2,0,2,0,delamination water_seepage
+DJI_20250703172709_0028.png,4,2,2,0,delamination vent
+DJI_20250703172934_0045.png,2,2,1,1,delamination
+DJI_20250703172945_0047.png,2,2,1,1,delamination
+DJI_20250703173051_0065.png,1,3,0,2,
+DJI_20250703091910_0015.png,2,1,1,0,water_seepage
+DJI_20250703104724_0068.png,3,2,1,0,vent
+DJI_20250703104740_0072.png,3,2,1,0,vent
+DJI_20250703104919_0093.png,4,3,1,0,vent
+DJI_20250703141423_0012.png,4,3,1,0,delamination
+DJI_20250703141446_0017.png,3,2,1,0,delamination
+DJI_20250703141456_0019.png,3,2,1,0,delamination
+DJI_20250703141542_0027.png,4,3,1,0,delamination
+DJI_20250703142037_0067.png,4,3,1,0,delamination
+DJI_20250703155303_0025.png,1,0,1,0,delamination
+DJI_20250703155319_0029.png,1,0,1,0,delamination
+DJI_20250703160354_0070.png,3,2,1,0,delamination
+DJI_20250703160401_0071.png,3,2,1,0,water_seepage
+DJI_20250703160606_0081.png,0,1,0,1,
+DJI_20250703160629_0088.png,1,0,1,0,delamination
+DJI_20250703160644_0093.png,1,0,1,0,delamination
+DJI_20250703162201_0081.png,1,2,0,1,
+DJI_20250703164655_0008.png,1,0,1,0,delamination
+DJI_20250703164841_0036.png,1,0,1,0,water_seepage
+DJI_20250703165139_0063.png,1,2,0,1,
+DJI_20250703101517_0026.png,3,3,0,0,
+DJI_20250703101605_0036.png,3,3,0,0,
+DJI_20250703105836_0156.png,0,0,0,0,
+DJI_20250703141357_0007.png,2,2,0,0,
+DJI_20250703152449_0024.png,0,0,0,0,
